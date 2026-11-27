@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Explorer</title>
+    <link rel="shortcut icon" href="meu icone do movei explorer.xcf" type="image/x-icon">
+
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.1.0"></script>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/main.js" defer></script>
+</head>
+<body>
+
+    <header>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="explorar.html">Explorar</a>
+            <a href="#">Favoritos</a>
+        </nav>
+
+        
+    </header>
+
+    <div id="form-pesquisa">
+                <input 
+                    type="text" 
+                    id="ipesquisa" 
+                    placeholder="Pesquisar filmes..."
+                >
+                <button type="submit" id="search">🔍</button>
+        </div>
+
+    <main>
+        <section id="hero">
+            <div>
+                <h2>Bem vindo! Descubra o seu próximo filme favorito.</h2>
+                <p>Explore milhares de filmes e encontre novas histórias.</p>
+            </div>
+        </section>
+
+        <section id="filmes">
+            <h2>Alguns filmes populares: </h2>
+
+            <div id="resultados">
+                <!-- Os filmes serão adicionados pelo JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    
+</body>
+</html>

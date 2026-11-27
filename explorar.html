@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorar</title>
+    <link rel="stylesheet" href="css/explorar.css">
+</head>
+<body>
+    <header>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="#">Explorar</a>
+            <a href="#">Favoritos</a>
+        </nav>
+
+        
+    </header>
+
+    <div id="form-pesquisa">
+                <input 
+                    type="text" 
+                    id="ipesquisa" 
+                    placeholder="Pesquisar filmes..."
+                >
+                <button type="submit" id="search">🔍</button>
+        </div>
+
+        <main>
+            <h1 id="tit">Alguns filmes para explorar:</h1>
+            <div id="resultado">
+                <!-- Código no javascript -->
+            </div>
+        </main>
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.1.0"></script>
+    <script src="js/explorar.js"></script>
+</body>
+</html>

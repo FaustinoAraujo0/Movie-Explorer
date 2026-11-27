@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+header {
+    background-color: #032541;
+    font-size: 18px;
+    padding: 20px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+#search {
+    border: none;
+    aspect-ratio: 1/1;
+    background-color: transparent;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+#search:hover {
+    cursor: pointer;
+    background-color: rgba(54, 53, 53, 0.795);
+}
+/*nav {
+
+}*/
+
+nav a {
+    text-decoration: none;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: rgba(69, 69, 226, 0.705);
+}
+
+#ipesquisa {
+    border: none;
+    outline: none;
+    margin: 20px;
+    margin-left: 35px;
+    width: 90%;
+    font-size: 18px;
+
+}
+
+#hero {
+    background-image: url("../images/imagem\ de\ fundo_1.jfif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: left center;
+    padding-left: 35px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    color: rgb(243, 241, 241);
+    font-weight: bolder;
+    font-size: 29px;
+    
+}
+
+#filmes {
+    padding: 35px;
+    margin-top: 20px;
+}
+
+#filmes h2 {
+    margin-bottom: 30px;
+}
+
+#resultados {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    width: 100%;
+}
+
+
+.imfilm {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+.filmemn h2{
+    font-size: 16px;
+    max-width: 200px;
+    overflow-wrap: anywhere;
+}
